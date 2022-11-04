@@ -56,7 +56,7 @@ var swiper = new Swiper(".blogs-slider", {
     
     
 });
-var loader = document.getElementById("preloader");
-window.addEventListener("load", function(){
-    loader.style.display = "none";
-})
+// var loader = document.getElementById("preloader");
+// window.addEventListener("load", function(){
+//     loader.style.display = "none";
+// })
